@@ -1,0 +1,8 @@
+<root>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+<resheader name="version"><value>2.0</value></resheader>
+<resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+<resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="panelSag.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Menu.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="kapak.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Yolcu0.jpg;System.Drawing.Bitmap, System.Drawing</value></data>
+</root>

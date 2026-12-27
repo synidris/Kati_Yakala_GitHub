@@ -3,20 +3,16 @@ using static KatiYakala.Tasarim;
 
 namespace KatiYakala
 {
-    public class MenuFormu : Form
+    public partial class MenuFormu : Form
     {
         string oyuncu;
 
-        public MenuFormu(string ad)
+        public MenuFormu() { InitializeComponent(); }
+
+        public MenuFormu(string ad) : this()
         {
             oyuncu = ad;
-            Panel p = Ekran(this);
-            Metin(p, "Hoş geldin, " + ad, 47, 143, 350, 48, 22);
-            Metin(p, "Otelin asansörü sana emanet.\nYolcunun istediği katı yakala!", 48, 200, 348, 74, 17);
-            AcceptButton = Buton(p, "OYUNA BAŞLA", 60, 309, 324, 58, Oyna, true);
-            Buton(p, "Skorlarım", 60, 383, 324, 49, Skorlar);
-            Buton(p, "Nasıl oynanır?", 60, 447, 324, 49, Kurallar);
-            Buton(p, "Oturumu kapat", 60, 511, 324, 49, Close);
+            karsilama.Text = "Hoş geldin, " + ad;
         }
 
         void Oyna()
@@ -35,6 +31,26 @@ namespace KatiYakala
                 "Doğru kat 100 puan kazandırır. Erken durursan veya hedefi geçersen 1 can kaybedersin.\n\n" +
                 "1. seviye      5 kat, kat başına 0,7 saniye\n2. seviye    10 kat, kat başına 0,4 saniye\n3. seviye    10 kat, kat başına 0,3 saniye\n\n" +
                 "Her seviyede 3 canla başlarsın. Üç seviyede beşer yolcu ulaştırırsan 1.500 puanla kazanırsın.", "Nasıl oynanır?");
+        }
+
+        private void basla_Click(object sender, System.EventArgs e)
+        {
+            Oyna();
+        }
+
+        private void skorlarim_Click(object sender, System.EventArgs e)
+        {
+            Skorlar();
+        }
+
+        private void kurallar_Click(object sender, System.EventArgs e)
+        {
+            Kurallar();
+        }
+
+        private void cikis_Click(object sender, System.EventArgs e)
+        {
+            Close();
         }
     }
 }

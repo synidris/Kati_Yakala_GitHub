@@ -19,4 +19,24 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <Compile Update="GirisFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="GirisFormu.Designer.cs"><DependentUpon>GirisFormu.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="GirisFormu.resx"><DependentUpon>GirisFormu.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="MenuFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="MenuFormu.Designer.cs"><DependentUpon>MenuFormu.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="MenuFormu.resx"><DependentUpon>MenuFormu.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="OyunFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="OyunFormu.Designer.cs"><DependentUpon>OyunFormu.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="OyunFormu.resx"><DependentUpon>OyunFormu.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="SkorFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="SkorFormu.Designer.cs"><DependentUpon>SkorFormu.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="SkorFormu.resx"><DependentUpon>SkorFormu.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
 </Project>

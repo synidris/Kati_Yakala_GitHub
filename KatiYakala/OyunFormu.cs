@@ -11,10 +11,12 @@ namespace KatiYakala
         bool bekliyor;
         int resimNo;
 
-        public OyunFormu(string ad)
+        public OyunFormu() { InitializeComponent(); }
+
+        public OyunFormu(string ad) : this()
         {
             oyuncu = ad;
-            EkraniKur();
+            OlaylariBagla();
             saat.Tick += KatDegistir;
             Shown += (s, e) => YolcuAl();
             FormClosed += (s, e) => saat.Dispose();
@@ -85,6 +87,21 @@ namespace KatiYakala
             catch (Exception hata) { MessageBox.Show(this, "Skor kaydedilemedi. " + hata.Message); }
             MessageBox.Show(this, sonuc + "!   " + oyun.Puan + " puan", "Katı Yakala");
             Close();
+        }
+
+        private void dur_Click(object sender, System.EventArgs e)
+        {
+            AsansoruDurdur();
+        }
+
+        private void mola_Click(object sender, System.EventArgs e)
+        {
+            Duraklat();
+        }
+
+        private void ses_Click(object sender, System.EventArgs e)
+        {
+            SesiDegistir();
         }
     }
 }

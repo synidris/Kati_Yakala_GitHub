@@ -13,3 +13,7 @@ Her seviyede beş yolcu ve üç can var. Asansör katları sırasıyla 0,7, 0,4 
 Hesaplar ve skorlar yerel SQLite veritabanında tutulur. **Skorlarım** ekranında son 10 oyunun puan grafiği görüntülenebilir ve skor geçmişi TXT olarak kaydedilebilir.
 
 Yolcu görselleri [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) modellerinden hazırlanmıştır. [MIT lisansı](KatiYakala/Gorseller/Rocketbox.txt)
+
+## Form tasarımı
+
+Çözüm Gezgini’nde GirisFormu.cs, MenuFormu.cs, OyunFormu.cs veya SkorFormu.cs dosyasını seçip Shift+F7 tuşlarına basın. Görsel düzeni tasarım ekranında değiştirin. OyunEkrani.cs çalışma sırasındaki güncellemeleri ve klavye ile ses işlemlerini içerir. Skor grafiği oyun tamamlandığında veri alır.

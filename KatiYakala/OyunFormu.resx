@@ -1,0 +1,13 @@
+<root>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+<resheader name="version"><value>2.0</value></resheader>
+<resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+<resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="panelSag.BackgroundImage" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Panel.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="yolcu.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Yolcu0.jpg;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="konusma.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Balon.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="can.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Can3.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="kat.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Kat0.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="adim.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Adim0.png;System.Drawing.Bitmap, System.Drawing</value></data>
+<data name="dur.Image" type="System.Resources.ResXFileRef, System.Windows.Forms"><value>Gorseller\Durdur.png;System.Drawing.Bitmap, System.Drawing</value></data>
+</root>

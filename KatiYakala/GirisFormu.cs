@@ -6,33 +6,13 @@ using static KatiYakala.Tasarim;
 
 namespace KatiYakala
 {
-    public class GirisFormu : Form
+    public partial class GirisFormu : Form
     {
-        readonly TextBox ad = new TextBox();
-        readonly TextBox sifre = new TextBox();
-        readonly Label baslik, bilgi;
-        readonly Button onay, degistir;
         bool kayitEkrani, mesgul;
 
         public GirisFormu()
         {
-            Panel p = Ekran(this);
-            baslik = Metin(p, "", 40, 121, 364, 47, 26);
-            Metin(p, "Oyuncu adı", 58, 174, 320, 28, 15).TextAlign = ContentAlignment.MiddleLeft;
-            ad.SetBounds(60, 205, 324, 35);
-            ad.Font = Yazi(19);
-            ad.MaxLength = 18;
-            p.Controls.Add(ad);
-            Metin(p, "Parola", 58, 248, 320, 28, 15).TextAlign = ContentAlignment.MiddleLeft;
-            sifre.SetBounds(60, 280, 324, 35);
-            sifre.Font = Yazi(19);
-            sifre.UseSystemPasswordChar = true;
-            sifre.MaxLength = 100;
-            p.Controls.Add(sifre);
-            bilgi = Metin(p, "", 46, 318, 352, 87, 15);
-            onay = Buton(p, "", 60, 414, 324, 53, Onayla, true);
-            degistir = Buton(p, "", 60, 480, 324, 48, EkranDegistir);
-            AcceptButton = onay;
+            InitializeComponent();
             FormClosing += (s, e) => { if (mesgul && e.CloseReason == CloseReason.UserClosing) e.Cancel = true; };
             EkraniGoster(false);
         }
@@ -121,6 +101,16 @@ namespace KatiYakala
             Hide();
             try { using (var menu = new MenuFormu(oyuncu)) menu.ShowDialog(); }
             finally { EkraniGoster(false); Show(); sifre.Focus(); }
+        }
+
+        private void onay_Click(object sender, System.EventArgs e)
+        {
+            Onayla();
+        }
+
+        private void degistir_Click(object sender, System.EventArgs e)
+        {
+            EkranDegistir();
         }
     }
 }
