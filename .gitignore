@@ -1,0 +1,13 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+*.user
+*.suo
+*.exe
+*.exe.config
+*.dll
+*.pdb
+*.db
+*.db-*
+Skorlarim.txt
